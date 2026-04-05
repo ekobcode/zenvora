@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zenvora Admin | Users</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Sidebar navigation">
+      <div class="sidebar-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-badge"><i class="bi bi-grid-1x2-fill"></i></div>
+          <div class="brand-text">
+            <span class="brand-label">Admin Suite</span>
+            <span class="brand-title">Zenvora Admin</span>
+          </div>
+        </a>
+        <p class="sidebar-section-label">Main Menu</p>
+        <nav class="sidebar-nav">
+          <a class="sidebar-link" href="index.html"><i class="bi bi-house-door"></i><span>Dashboard</span></a>
+          <a class="sidebar-link" href="analytics.html"><i class="bi bi-bar-chart"></i><span>Analytics</span></a>
+          <a class="sidebar-link active" href="users.html"><i class="bi bi-people"></i><span>Users</span></a>
+          <a class="sidebar-link" href="products.html"><i class="bi bi-box-seam"></i><span>Products</span></a>
+          <a class="sidebar-link" href="transactions.html"><i class="bi bi-credit-card-2-front"></i><span>Transactions</span></a>
+          <a class="sidebar-link" href="reports.html"><i class="bi bi-file-earmark-text"></i><span>Reports</span></a>
+          <a class="sidebar-link" href="settings.html"><i class="bi bi-gear"></i><span>Settings</span></a>
+          <details class="sidebar-group" open>
+            <summary>
+              <span class="sidebar-group-label"><i class="bi bi-grid"></i><span>Components</span></span>
+              <i class="bi bi-chevron-down sidebar-group-caret"></i>
+            </summary>
+            <div class="sidebar-submenu">
+              <a class="sidebar-sublink" href="accordion.html"><i class="bi bi-layout-text-sidebar-reverse"></i><span>Accordion</span></a>
+              <a class="sidebar-sublink" href="tabs.html"><i class="bi bi-ui-radios"></i><span>Tabs</span></a>
+              <a class="sidebar-sublink" href="modal.html"><i class="bi bi-window-stack"></i><span>Modal</span></a>
+              <a class="sidebar-sublink" href="offcanvas.html"><i class="bi bi-layout-sidebar-inset"></i><span>Offcanvas</span></a>
+              <a class="sidebar-sublink" href="cards.html"><i class="bi bi-card-heading"></i><span>Cards</span></a>
+              <a class="sidebar-sublink" href="charts.html"><i class="bi bi-pie-chart"></i><span>Charts</span></a>
+              <a class="sidebar-sublink" href="alerts.html"><i class="bi bi-exclamation-octagon"></i><span>Alerts</span></a>
+              <a class="sidebar-sublink" href="toasts.html"><i class="bi bi-badge-ad"></i><span>Toasts</span></a>
+              <a class="sidebar-sublink" href="tables.html"><i class="bi bi-table"></i><span>Tables</span></a>
+              <a class="sidebar-sublink" href="datatables.html"><i class="bi bi-layout-text-window-reverse"></i><span>DataTables</span></a>
+              <a class="sidebar-sublink" href="pagination.html"><i class="bi bi-three-dots"></i><span>Pagination</span></a>
+              <a class="sidebar-sublink" href="steps.html"><i class="bi bi-signpost-split"></i><span>Steps</span></a>
+              <a class="sidebar-sublink" href="placeholder.html"><i class="bi bi-hourglass-split"></i><span>Placeholder</span></a>
+              <a class="sidebar-sublink" href="forms.html"><i class="bi bi-ui-checks-grid"></i><span>Forms</span></a>
+              <details class="sidebar-subgroup" open>
+                <summary>
+                  <span class="sidebar-group-label"><i class="bi bi-shield-lock"></i><span>Authentication</span></span>
+                  <i class="bi bi-chevron-down sidebar-group-caret"></i>
+                </summary>
+                <div class="sidebar-subgroup-menu">
+                  <a class="sidebar-sublink" href="auth-login.html"><i class="bi bi-box-arrow-in-right"></i><span>Login</span></a>
+                  <a class="sidebar-sublink" href="auth-register.html"><i class="bi bi-person-plus"></i><span>Register</span></a>
+                  <a class="sidebar-sublink" href="auth-forgot-password.html"><i class="bi bi-key"></i><span>Forgot Password</span></a>
+                </div>
+              </details>
+            </div>
+          </details>
+          <a class="sidebar-link" href="logout.html"><i class="bi bi-box-arrow-right"></i><span>Logout</span></a>
+        </nav>
+        <div class="sidebar-footer">
+          <p class="mb-1 fw-semibold text-white">Team Capacity</p>
+          <p class="small mb-3">Customer success coverage is healthy with 92% of accounts assigned.</p>
+          <div class="progress progress-soft">
+            <div class="progress-bar bg-info" style="width: 92%"></div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay" data-sidebar-overlay></div>
+
+    <div class="main-panel">
+      <header class="topbar">
+        <div class="topbar-surface">
+          <button class="btn icon-button sidebar-toggle" type="button" data-sidebar-toggle aria-label="Toggle sidebar">
+            <i class="bi bi-list"></i>
+          </button>
+          <div class="search-shell">
+            <i class="bi bi-search"></i>
+            <input type="search" class="form-control" placeholder="Search users, teams, roles...">
+          </div>
+          <div class="topbar-actions">
+            <button class="btn icon-button" type="button" aria-label="Notifications"><i class="bi bi-bell"></i><span class="icon-badge"></span></button>
+            <a class="btn icon-button" href="chat.html" aria-label="Messages"><i class="bi bi-chat-left-text"></i><span class="icon-badge"></span></a>
+            <div class="dropdown">
+              <button class="btn user-menu dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <span class="avatar">AL</span>
+                <span class="d-none d-md-inline text-start">
+                  <strong class="d-block">Eko Budiarto</strong>
+                  <small class="text-secondary">Product Lead</small>
+                </span>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end shadow border-0 p-2">
+                <li><a class="dropdown-item rounded-3 py-2" href="settings.html">Profile Settings</a></li>
+                <li><a class="dropdown-item rounded-3 py-2" href="reports.html">Download Reports</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item rounded-3 py-2" href="logout.html">Sign Out</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-wrapper">
+        <section class="page-header">
+          <div>
+            <span class="eyebrow"><i class="bi bi-people-fill"></i> Team management</span>
+            <h1 class="page-title">Users</h1>
+            <p class="page-subtitle">Manage platform users, team members, permissions, and workspace access from a clean directory-style admin view.</p>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-primary px-4 rounded-pill"><i class="bi bi-person-plus me-2"></i>Invite User</button>
+            <button class="btn btn-light px-4 rounded-pill border"><i class="bi bi-upload me-2"></i>Import CSV</button>
+          </div>
+        </section>
+
+        <section class="surface-card mb-4">
+          <div class="row g-3 align-items-end">
+            <div class="col-md-4">
+              <label class="form-label">Search</label>
+              <input type="text" class="form-control" value="Alicia" aria-label="Search users">
+            </div>
+            <div class="col-md-3">
+              <label class="form-label">Role</label>
+              <select class="form-select">
+                <option selected>All Roles</option>
+                <option>Admin</option>
+                <option>Manager</option>
+                <option>Support</option>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label">Status</label>
+              <select class="form-select">
+                <option selected>Active Only</option>
+                <option>Pending</option>
+                <option>Suspended</option>
+              </select>
+            </div>
+            <div class="col-md-2">
+              <button class="btn btn-primary w-100 rounded-pill">Apply</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="table-card">
+          <div class="card-header-row">
+            <div>
+              <h3 class="section-title">User Directory</h3>
+              <p class="section-text">Showing active users, roles, teams, and recent activity.</p>
+            </div>
+            <div class="avatar-stack">
+              <span class="avatar-sm">AN</span>
+              <span class="avatar-sm">RK</span>
+              <span class="avatar-sm">SM</span>
+              <span class="avatar-sm">+8</span>
+            </div>
+          </div>
+          <div class="table-responsive">
+            <table class="table align-middle mb-0">
+              <thead>
+                <tr>
+                  <th>User</th>
+                  <th>Role</th>
+                  <th>Team</th>
+                  <th>Last Active</th>
+                  <th>Status</th>
+                  <th class="text-end">Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center gap-3">
+                      <span class="avatar-sm ms-1">AC</span>
+                      <div>
+                        <strong class="d-block">Alicia Carter</strong>
+                        <small class="muted">alicia@zenvoraadmin.io</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Administrator</td>
+                  <td>Operations</td>
+                  <td>5 min ago</td>
+                  <td><span class="status-badge success">Active</span></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-light border rounded-pill">Edit</button>
+                    <button class="btn btn-sm btn-light border rounded-pill">View</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center gap-3">
+                      <span class="avatar-sm ms-1">JS</span>
+                      <div>
+                        <strong class="d-block">Jordan Silva</strong>
+                        <small class="muted">jordan@zenvoraadmin.io</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Manager</td>
+                  <td>Growth</td>
+                  <td>28 min ago</td>
+                  <td><span class="status-badge success">Active</span></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-light border rounded-pill">Edit</button>
+                    <button class="btn btn-sm btn-light border rounded-pill">View</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center gap-3">
+                      <span class="avatar-sm ms-1">LM</span>
+                      <div>
+                        <strong class="d-block">Lena Morgan</strong>
+                        <small class="muted">lena@zenvoraadmin.io</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Support Lead</td>
+                  <td>Customer Success</td>
+                  <td>1 hour ago</td>
+                  <td><span class="status-badge warning">Pending</span></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-light border rounded-pill">Resend</button>
+                    <button class="btn btn-sm btn-light border rounded-pill">View</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center gap-3">
+                      <span class="avatar-sm ms-1">DR</span>
+                      <div>
+                        <strong class="d-block">Diego Ramirez</strong>
+                        <small class="muted">diego@zenvoraadmin.io</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Analyst</td>
+                  <td>Finance</td>
+                  <td>Yesterday</td>
+                  <td><span class="status-badge info">Invited</span></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-light border rounded-pill">Edit</button>
+                    <button class="btn btn-sm btn-light border rounded-pill">View</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center gap-3">
+                      <span class="avatar-sm ms-1">TB</span>
+                      <div>
+                        <strong class="d-block">Tessa Brown</strong>
+                        <small class="muted">tessa@zenvoraadmin.io</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Coordinator</td>
+                  <td>Operations</td>
+                  <td>2 days ago</td>
+                  <td><span class="status-badge danger">Suspended</span></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-light border rounded-pill">Reactivate</button>
+                    <button class="btn btn-sm btn-light border rounded-pill">View</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-card">
+          <span>User directory with role filters and management actions.</span>
+          <span>&copy; <span data-current-year></span> Zenvora Admin. Team operations workspace.</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

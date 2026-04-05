@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zenvora Admin | Dashboard</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Sidebar navigation">
+      <div class="sidebar-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-badge"><i class="bi bi-grid-1x2-fill"></i></div>
+          <div class="brand-text">
+            <span class="brand-label">Admin Suite</span>
+            <span class="brand-title">Zenvora Admin</span>
+          </div>
+        </a>
+        <p class="sidebar-section-label">Main Menu</p>
+        <nav class="sidebar-nav">
+          <a class="sidebar-link active" href="index.html"><i class="bi bi-house-door"></i><span>Dashboard</span></a>
+          <a class="sidebar-link" href="analytics.html"><i class="bi bi-bar-chart"></i><span>Analytics</span></a>
+          <a class="sidebar-link" href="users.html"><i class="bi bi-people"></i><span>Users</span></a>
+          <a class="sidebar-link" href="products.html"><i class="bi bi-box-seam"></i><span>Products</span></a>
+          <a class="sidebar-link" href="transactions.html"><i class="bi bi-credit-card-2-front"></i><span>Transactions</span></a>
+          <a class="sidebar-link" href="reports.html"><i class="bi bi-file-earmark-text"></i><span>Reports</span></a>
+          <a class="sidebar-link" href="settings.html"><i class="bi bi-gear"></i><span>Settings</span></a>
+          <details class="sidebar-group" open>
+            <summary>
+              <span class="sidebar-group-label"><i class="bi bi-grid"></i><span>Components</span></span>
+              <i class="bi bi-chevron-down sidebar-group-caret"></i>
+            </summary>
+            <div class="sidebar-submenu">
+              <a class="sidebar-sublink" href="accordion.html"><i class="bi bi-layout-text-sidebar-reverse"></i><span>Accordion</span></a>
+              <a class="sidebar-sublink" href="tabs.html"><i class="bi bi-ui-radios"></i><span>Tabs</span></a>
+              <a class="sidebar-sublink" href="modal.html"><i class="bi bi-window-stack"></i><span>Modal</span></a>
+              <a class="sidebar-sublink" href="offcanvas.html"><i class="bi bi-layout-sidebar-inset"></i><span>Offcanvas</span></a>
+              <a class="sidebar-sublink" href="cards.html"><i class="bi bi-card-heading"></i><span>Cards</span></a>
+              <a class="sidebar-sublink" href="charts.html"><i class="bi bi-pie-chart"></i><span>Charts</span></a>
+              <a class="sidebar-sublink" href="alerts.html"><i class="bi bi-exclamation-octagon"></i><span>Alerts</span></a>
+              <a class="sidebar-sublink" href="toasts.html"><i class="bi bi-badge-ad"></i><span>Toasts</span></a>
+              <a class="sidebar-sublink" href="tables.html"><i class="bi bi-table"></i><span>Tables</span></a>
+              <a class="sidebar-sublink" href="datatables.html"><i class="bi bi-layout-text-window-reverse"></i><span>DataTables</span></a>
+              <a class="sidebar-sublink" href="pagination.html"><i class="bi bi-three-dots"></i><span>Pagination</span></a>
+              <a class="sidebar-sublink" href="steps.html"><i class="bi bi-signpost-split"></i><span>Steps</span></a>
+              <a class="sidebar-sublink" href="placeholder.html"><i class="bi bi-hourglass-split"></i><span>Placeholder</span></a>
+              <a class="sidebar-sublink" href="forms.html"><i class="bi bi-ui-checks-grid"></i><span>Forms</span></a>
+              <details class="sidebar-subgroup" open>
+                <summary>
+                  <span class="sidebar-group-label"><i class="bi bi-shield-lock"></i><span>Authentication</span></span>
+                  <i class="bi bi-chevron-down sidebar-group-caret"></i>
+                </summary>
+                <div class="sidebar-subgroup-menu">
+                  <a class="sidebar-sublink" href="auth-login.html"><i class="bi bi-box-arrow-in-right"></i><span>Login</span></a>
+                  <a class="sidebar-sublink" href="auth-register.html"><i class="bi bi-person-plus"></i><span>Register</span></a>
+                  <a class="sidebar-sublink" href="auth-forgot-password.html"><i class="bi bi-key"></i><span>Forgot Password</span></a>
+                </div>
+              </details>
+            </div>
+          </details>
+          <a class="sidebar-link" href="logout.html"><i class="bi bi-box-arrow-right"></i><span>Logout</span></a>
+        </nav>
+        <div class="sidebar-footer">
+          <p class="mb-1 fw-semibold text-white">Performance Snapshot</p>
+          <p class="small mb-3">Revenue grew 18.6% this month with stronger subscription renewals.</p>
+          <div class="progress progress-soft">
+            <div class="progress-bar bg-primary" style="width: 78%"></div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay" data-sidebar-overlay></div>
+
+    <div class="main-panel">
+      <header class="topbar">
+        <div class="topbar-surface">
+          <button class="btn icon-button sidebar-toggle" type="button" data-sidebar-toggle aria-label="Toggle sidebar">
+            <i class="bi bi-list"></i>
+          </button>
+          <div class="search-shell">
+            <i class="bi bi-search"></i>
+            <input type="search" class="form-control" placeholder="Search dashboard data, orders, users...">
+          </div>
+          <div class="topbar-actions">
+            <button class="btn icon-button" type="button" aria-label="Notifications">
+              <i class="bi bi-bell"></i>
+              <span class="icon-badge"></span>
+            </button>
+            <a class="btn icon-button" href="chat.html" aria-label="Messages">
+              <i class="bi bi-chat-left-text"></i>
+              <span class="icon-badge"></span>
+            </a>
+            <div class="dropdown">
+              <button class="btn user-menu dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <span class="avatar">AL</span>
+                <span class="d-none d-md-inline text-start">
+                  <strong class="d-block">Eko Budiarto</strong>
+                  <small class="text-secondary">Product Lead</small>
+                </span>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end shadow border-0 p-2">
+                <li><a class="dropdown-item rounded-3 py-2" href="settings.html">Profile Settings</a></li>
+                <li><a class="dropdown-item rounded-3 py-2" href="reports.html">Download Reports</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item rounded-3 py-2" href="logout.html">Sign Out</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-wrapper">
+        <section class="page-header">
+          <div>
+            <span class="eyebrow"><i class="bi bi-stars"></i> Weekly overview</span>
+            <h1 class="page-title">Welcome back, Budi</h1>
+            <p class="page-subtitle">Here’s what’s happening across your business today, including revenue momentum, order flow, and team activity.</p>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-primary px-4 rounded-pill"><i class="bi bi-plus-lg me-2"></i>Create Report</button>
+            <button class="btn btn-light px-4 rounded-pill border"><i class="bi bi-download me-2"></i>Export Data</button>
+          </div>
+        </section>
+
+        <section class="row g-4 mb-4">
+          <div class="col-sm-6 col-xl-3">
+            <article class="metric-card h-100">
+              <span class="metric-icon"><i class="bi bi-currency-dollar"></i></span>
+              <p class="metric-label mb-0">Monthly Revenue</p>
+              <h2 class="metric-value">$128,420</h2>
+              <div class="metric-meta"><span class="trend-up"><i class="bi bi-arrow-up-right"></i> 12.8%</span><span>vs last month</span></div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-xl-3">
+            <article class="metric-card h-100">
+              <span class="metric-icon"><i class="bi bi-bag-check"></i></span>
+              <p class="metric-label mb-0">Orders Processed</p>
+              <h2 class="metric-value">3,842</h2>
+              <div class="metric-meta"><span class="trend-up"><i class="bi bi-arrow-up-right"></i> 8.4%</span><span>fulfillment rate improving</span></div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-xl-3">
+            <article class="metric-card h-100">
+              <span class="metric-icon"><i class="bi bi-people"></i></span>
+              <p class="metric-label mb-0">Active Customers</p>
+              <h2 class="metric-value">14,892</h2>
+              <div class="metric-meta"><span class="trend-up"><i class="bi bi-arrow-up-right"></i> 4.1%</span><span>weekly retention</span></div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-xl-3">
+            <article class="metric-card h-100">
+              <span class="metric-icon"><i class="bi bi-graph-down-arrow"></i></span>
+              <p class="metric-label mb-0">Churn Risk</p>
+              <h2 class="metric-value">2.6%</h2>
+              <div class="metric-meta"><span class="trend-down"><i class="bi bi-arrow-down-right"></i> 0.7%</span><span>lower than target</span></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="row g-4 mb-4">
+          <div class="col-xl-8">
+            <article class="surface-card h-100">
+              <div class="card-header-row">
+                <div>
+                  <h3 class="section-title">Sales Overview</h3>
+                  <p class="section-text">Revenue versus conversion performance over the last 6 months.</p>
+                </div>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-light border rounded-pill px-3">Monthly</button>
+                  <button class="btn btn-primary rounded-pill px-3">Quarterly</button>
+                </div>
+              </div>
+              <div class="chart-placeholder">
+                <div class="chart-grid"></div>
+                <div class="chart-line"></div>
+                <div class="chart-line secondary"></div>
+                <div class="chart-legend">
+                  <div class="legend-item"><span class="legend-dot primary"></span>Revenue</div>
+                  <div class="legend-item"><span class="legend-dot success"></span>Conversions</div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-xl-4">
+            <article class="surface-card h-100">
+              <div class="card-header-row">
+                <div>
+                  <h3 class="section-title">Recent Activities</h3>
+                  <p class="section-text">Live updates from your team and customer operations.</p>
+                </div>
+              </div>
+              <div class="activity-list">
+                <div class="activity-item">
+                  <span class="activity-dot primary"></span>
+                  <div>
+                    <p class="activity-title">New enterprise client onboarded</p>
+                    <p class="activity-text mb-1">Northstar Labs activated 240 seats and started a yearly contract.</p>
+                    <small class="activity-time">12 minutes ago</small>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <span class="activity-dot success"></span>
+                  <div>
+                    <p class="activity-title">Marketing automation published</p>
+                    <p class="activity-text mb-1">Lifecycle email sequence shipped for onboarding and upsell segments.</p>
+                    <small class="activity-time">38 minutes ago</small>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <span class="activity-dot warning"></span>
+                  <div>
+                    <p class="activity-title">Refund review requested</p>
+                    <p class="activity-text mb-1">Finance flagged 7 subscription refunds for manual approval.</p>
+                    <small class="activity-time">1 hour ago</small>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <span class="activity-dot primary"></span>
+                  <div>
+                    <p class="activity-title">Infrastructure health stable</p>
+                    <p class="activity-text mb-1">API latency stayed below 220ms during the latest traffic peak.</p>
+                    <small class="activity-time">2 hours ago</small>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="row g-4 mb-4">
+          <div class="col-xl-8">
+            <article class="table-card h-100">
+              <div class="card-header-row">
+                <div>
+                  <h3 class="section-title">Recent Orders</h3>
+                  <p class="section-text">Latest customer orders and fulfillment statuses.</p>
+                </div>
+                <a href="transactions.html" class="btn btn-light border rounded-pill px-3">View All Orders</a>
+              </div>
+              <div class="table-responsive">
+                <table class="table align-middle mb-0">
+                  <thead>
+                    <tr>
+                      <th>Order ID</th>
+                      <th>Customer</th>
+                      <th>Date</th>
+                      <th>Total</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>#ORD-1098</td>
+                      <td>Marina Cole</td>
+                      <td>Apr 05, 2026</td>
+                      <td>$1,240</td>
+                      <td><span class="status-badge success">Completed</span></td>
+                    </tr>
+                    <tr>
+                      <td>#ORD-1097</td>
+                      <td>Pixel Union</td>
+                      <td>Apr 05, 2026</td>
+                      <td>$6,850</td>
+                      <td><span class="status-badge info">Processing</span></td>
+                    </tr>
+                    <tr>
+                      <td>#ORD-1096</td>
+                      <td>Harper Stone</td>
+                      <td>Apr 04, 2026</td>
+                      <td>$860</td>
+                      <td><span class="status-badge warning">Pending</span></td>
+                    </tr>
+                    <tr>
+                      <td>#ORD-1095</td>
+                      <td>Studio Zenvora</td>
+                      <td>Apr 04, 2026</td>
+                      <td>$3,410</td>
+                      <td><span class="status-badge success">Completed</span></td>
+                    </tr>
+                    <tr>
+                      <td>#ORD-1094</td>
+                      <td>Calm Harbor</td>
+                      <td>Apr 03, 2026</td>
+                      <td>$1,980</td>
+                      <td><span class="status-badge danger">Refunded</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+          <div class="col-xl-4">
+            <article class="surface-card h-100">
+              <div class="card-header-row">
+                <div>
+                  <h3 class="section-title">Quick Actions</h3>
+                  <p class="section-text">Shortcuts for the most common admin tasks.</p>
+                </div>
+              </div>
+              <div class="quick-action-grid">
+                <a href="users.html" class="quick-action">
+                  <span class="quick-action-icon"><i class="bi bi-person-plus"></i></span>
+                  <div>
+                    <strong class="d-block">Add User</strong>
+                    <span class="muted small">Invite team members</span>
+                  </div>
+                </a>
+                <a href="products.html" class="quick-action">
+                  <span class="quick-action-icon"><i class="bi bi-box2-heart"></i></span>
+                  <div>
+                    <strong class="d-block">New Product</strong>
+                    <span class="muted small">Launch inventory</span>
+                  </div>
+                </a>
+                <a href="reports.html" class="quick-action">
+                  <span class="quick-action-icon"><i class="bi bi-file-earmark-bar-graph"></i></span>
+                  <div>
+                    <strong class="d-block">Build Report</strong>
+                    <span class="muted small">Export insights</span>
+                  </div>
+                </a>
+                <a href="settings.html" class="quick-action">
+                  <span class="quick-action-icon"><i class="bi bi-shield-check"></i></span>
+                  <div>
+                    <strong class="d-block">Security</strong>
+                    <span class="muted small">Update controls</span>
+                  </div>
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-card">
+          <span>Zenvora Admin dashboard interface.</span>
+          <span>&copy; <span data-current-year></span> Zenvora Admin. Designed for modern SaaS operations.</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

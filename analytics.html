@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zenvora Admin | Analytics</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Sidebar navigation">
+      <div class="sidebar-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-badge"><i class="bi bi-grid-1x2-fill"></i></div>
+          <div class="brand-text">
+            <span class="brand-label">Admin Suite</span>
+            <span class="brand-title">Zenvora Admin</span>
+          </div>
+        </a>
+        <p class="sidebar-section-label">Main Menu</p>
+        <nav class="sidebar-nav">
+          <a class="sidebar-link" href="index.html"><i class="bi bi-house-door"></i><span>Dashboard</span></a>
+          <a class="sidebar-link active" href="analytics.html"><i class="bi bi-bar-chart"></i><span>Analytics</span></a>
+          <a class="sidebar-link" href="users.html"><i class="bi bi-people"></i><span>Users</span></a>
+          <a class="sidebar-link" href="products.html"><i class="bi bi-box-seam"></i><span>Products</span></a>
+          <a class="sidebar-link" href="transactions.html"><i class="bi bi-credit-card-2-front"></i><span>Transactions</span></a>
+          <a class="sidebar-link" href="reports.html"><i class="bi bi-file-earmark-text"></i><span>Reports</span></a>
+          <a class="sidebar-link" href="settings.html"><i class="bi bi-gear"></i><span>Settings</span></a>
+          <details class="sidebar-group" open>
+            <summary>
+              <span class="sidebar-group-label"><i class="bi bi-grid"></i><span>Components</span></span>
+              <i class="bi bi-chevron-down sidebar-group-caret"></i>
+            </summary>
+            <div class="sidebar-submenu">
+              <a class="sidebar-sublink" href="accordion.html"><i class="bi bi-layout-text-sidebar-reverse"></i><span>Accordion</span></a>
+              <a class="sidebar-sublink" href="tabs.html"><i class="bi bi-ui-radios"></i><span>Tabs</span></a>
+              <a class="sidebar-sublink" href="modal.html"><i class="bi bi-window-stack"></i><span>Modal</span></a>
+              <a class="sidebar-sublink" href="offcanvas.html"><i class="bi bi-layout-sidebar-inset"></i><span>Offcanvas</span></a>
+              <a class="sidebar-sublink" href="cards.html"><i class="bi bi-card-heading"></i><span>Cards</span></a>
+              <a class="sidebar-sublink" href="charts.html"><i class="bi bi-pie-chart"></i><span>Charts</span></a>
+              <a class="sidebar-sublink" href="alerts.html"><i class="bi bi-exclamation-octagon"></i><span>Alerts</span></a>
+              <a class="sidebar-sublink" href="toasts.html"><i class="bi bi-badge-ad"></i><span>Toasts</span></a>
+              <a class="sidebar-sublink" href="tables.html"><i class="bi bi-table"></i><span>Tables</span></a>
+              <a class="sidebar-sublink" href="datatables.html"><i class="bi bi-layout-text-window-reverse"></i><span>DataTables</span></a>
+              <a class="sidebar-sublink" href="pagination.html"><i class="bi bi-three-dots"></i><span>Pagination</span></a>
+              <a class="sidebar-sublink" href="steps.html"><i class="bi bi-signpost-split"></i><span>Steps</span></a>
+              <a class="sidebar-sublink" href="placeholder.html"><i class="bi bi-hourglass-split"></i><span>Placeholder</span></a>
+              <a class="sidebar-sublink" href="forms.html"><i class="bi bi-ui-checks-grid"></i><span>Forms</span></a>
+              <details class="sidebar-subgroup" open>
+                <summary>
+                  <span class="sidebar-group-label"><i class="bi bi-shield-lock"></i><span>Authentication</span></span>
+                  <i class="bi bi-chevron-down sidebar-group-caret"></i>
+                </summary>
+                <div class="sidebar-subgroup-menu">
+                  <a class="sidebar-sublink" href="auth-login.html"><i class="bi bi-box-arrow-in-right"></i><span>Login</span></a>
+                  <a class="sidebar-sublink" href="auth-register.html"><i class="bi bi-person-plus"></i><span>Register</span></a>
+                  <a class="sidebar-sublink" href="auth-forgot-password.html"><i class="bi bi-key"></i><span>Forgot Password</span></a>
+                </div>
+              </details>
+            </div>
+          </details>
+          <a class="sidebar-link" href="logout.html"><i class="bi bi-box-arrow-right"></i><span>Logout</span></a>
+        </nav>
+        <div class="sidebar-footer">
+          <p class="mb-1 fw-semibold text-white">Growth Benchmarks</p>
+          <p class="small mb-3">Traffic-to-trial conversion is tracking 6% above the quarterly target.</p>
+          <div class="progress progress-soft">
+            <div class="progress-bar bg-success" style="width: 82%"></div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay" data-sidebar-overlay></div>
+
+    <div class="main-panel">
+      <header class="topbar">
+        <div class="topbar-surface">
+          <button class="btn icon-button sidebar-toggle" type="button" data-sidebar-toggle aria-label="Toggle sidebar">
+            <i class="bi bi-list"></i>
+          </button>
+          <div class="search-shell">
+            <i class="bi bi-search"></i>
+            <input type="search" class="form-control" placeholder="Search analytics, funnels, KPIs...">
+          </div>
+          <div class="topbar-actions">
+            <button class="btn icon-button" type="button" aria-label="Notifications"><i class="bi bi-bell"></i><span class="icon-badge"></span></button>
+            <a class="btn icon-button" href="chat.html" aria-label="Messages"><i class="bi bi-chat-left-text"></i><span class="icon-badge"></span></a>
+            <div class="dropdown">
+              <button class="btn user-menu dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <span class="avatar">AL</span>
+                <span class="d-none d-md-inline text-start">
+                  <strong class="d-block">Eko Budiarto</strong>
+                  <small class="text-secondary">Product Lead</small>
+                </span>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end shadow border-0 p-2">
+                <li><a class="dropdown-item rounded-3 py-2" href="settings.html">Profile Settings</a></li>
+                <li><a class="dropdown-item rounded-3 py-2" href="reports.html">Download Reports</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item rounded-3 py-2" href="logout.html">Sign Out</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-wrapper">
+        <section class="page-header">
+          <div>
+            <span class="eyebrow"><i class="bi bi-graph-up-arrow"></i> Performance analytics</span>
+            <h1 class="page-title">Analytics Hub</h1>
+            <p class="page-subtitle">Monitor acquisition, retention, and monetization signals through a high-level analytics dashboard built for weekly operating reviews.</p>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-primary px-4 rounded-pill"><i class="bi bi-sliders2-vertical me-2"></i>Customize View</button>
+            <button class="btn btn-light px-4 rounded-pill border"><i class="bi bi-funnel me-2"></i>Filter Range</button>
+          </div>
+        </section>
+
+        <section class="row g-4 mb-4">
+          <div class="col-sm-6 col-xl-3">
+            <article class="metric-card h-100">
+              <span class="metric-icon"><i class="bi bi-people-fill"></i></span>
+              <p class="metric-label mb-0">Visitors</p>
+              <h2 class="metric-value">92.4K</h2>
+              <div class="metric-meta"><span class="trend-up"><i class="bi bi-arrow-up-right"></i> 14.2%</span><span>organic traffic surge</span></div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-xl-3">
+            <article class="metric-card h-100">
+              <span class="metric-icon"><i class="bi bi-mouse2"></i></span>
+              <p class="metric-label mb-0">CTR</p>
+              <h2 class="metric-value">6.8%</h2>
+              <div class="metric-meta"><span class="trend-up"><i class="bi bi-arrow-up-right"></i> 1.1%</span><span>better campaign alignment</span></div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-xl-3">
+            <article class="metric-card h-100">
+              <span class="metric-icon"><i class="bi bi-person-check"></i></span>
+              <p class="metric-label mb-0">Trial Signups</p>
+              <h2 class="metric-value">3,126</h2>
+              <div class="metric-meta"><span class="trend-up"><i class="bi bi-arrow-up-right"></i> 9.7%</span><span>higher landing page lift</span></div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-xl-3">
+            <article class="metric-card h-100">
+              <span class="metric-icon"><i class="bi bi-hourglass-split"></i></span>
+              <p class="metric-label mb-0">Avg. Session</p>
+              <h2 class="metric-value">08:42</h2>
+              <div class="metric-meta"><span class="trend-up"><i class="bi bi-arrow-up-right"></i> 5.4%</span><span>engagement deepening</span></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="row g-4 mb-4">
+          <div class="col-xl-8">
+            <article class="surface-card h-100">
+              <div class="card-header-row">
+                <div>
+                  <h3 class="section-title">Revenue Trend</h3>
+                  <p class="section-text">Comparison of recurring revenue, new sales, and expansion revenue.</p>
+                </div>
+                <span class="tag-badge info">Updated 5 min ago</span>
+              </div>
+              <div class="chart-placeholder">
+                <div class="chart-grid"></div>
+                <div class="chart-line"></div>
+                <div class="chart-line secondary"></div>
+                <div class="chart-legend">
+                  <div class="legend-item"><span class="legend-dot primary"></span>MRR</div>
+                  <div class="legend-item"><span class="legend-dot success"></span>Upsell</div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-xl-4">
+            <article class="surface-card h-100">
+              <div class="card-header-row">
+                <div>
+                  <h3 class="section-title">KPI Summary</h3>
+                  <p class="section-text">Key benchmarks against quarterly goals.</p>
+                </div>
+              </div>
+              <div class="d-grid gap-3">
+                <div>
+                  <div class="d-flex justify-content-between mb-2"><span>Net Revenue Retention</span><strong>112%</strong></div>
+                  <div class="progress progress-soft"><div class="progress-bar bg-primary" style="width: 88%"></div></div>
+                </div>
+                <div>
+                  <div class="d-flex justify-content-between mb-2"><span>Lead-to-Demo Rate</span><strong>39%</strong></div>
+                  <div class="progress progress-soft"><div class="progress-bar bg-success" style="width: 72%"></div></div>
+                </div>
+                <div>
+                  <div class="d-flex justify-content-between mb-2"><span>Paid Conversion</span><strong>17%</strong></div>
+                  <div class="progress progress-soft"><div class="progress-bar bg-warning" style="width: 61%"></div></div>
+                </div>
+                <div>
+                  <div class="d-flex justify-content-between mb-2"><span>Customer Health Score</span><strong>81%</strong></div>
+                  <div class="progress progress-soft"><div class="progress-bar bg-info" style="width: 81%"></div></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="row g-4">
+          <div class="col-lg-6">
+            <article class="surface-card h-100">
+              <div class="card-header-row">
+                <div>
+                  <h3 class="section-title">Funnel Performance</h3>
+                  <p class="section-text">Pipeline quality from visit to converted customer.</p>
+                </div>
+              </div>
+              <div class="chart-placeholder mini-chart">
+                <div class="chart-grid"></div>
+                <div class="chart-line secondary"></div>
+              </div>
+              <div class="row g-3 mt-2">
+                <div class="col-6">
+                  <div class="info-card">
+                    <p class="section-label mb-1">Lead Volume</p>
+                    <h4 class="mb-1">12,870</h4>
+                    <small class="muted">Top channel: Search ads</small>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="info-card">
+                    <p class="section-label mb-1">Sales Qualified</p>
+                    <h4 class="mb-1">2,194</h4>
+                    <small class="muted">Strongest region: APAC</small>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="table-card h-100">
+              <div class="card-header-row">
+                <div>
+                  <h3 class="section-title">Channel Breakdown</h3>
+                  <p class="section-text">Traffic and conversion trends by acquisition source.</p>
+                </div>
+              </div>
+              <div class="table-responsive">
+                <table class="table align-middle mb-0">
+                  <thead>
+                    <tr>
+                      <th>Channel</th>
+                      <th>Sessions</th>
+                      <th>Conversions</th>
+                      <th>Growth</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Organic Search</td>
+                      <td>34,890</td>
+                      <td>7.1%</td>
+                      <td><span class="status-badge success">+12.4%</span></td>
+                    </tr>
+                    <tr>
+                      <td>Paid Social</td>
+                      <td>18,240</td>
+                      <td>5.8%</td>
+                      <td><span class="status-badge info">+8.6%</span></td>
+                    </tr>
+                    <tr>
+                      <td>Partner Referrals</td>
+                      <td>9,820</td>
+                      <td>9.4%</td>
+                      <td><span class="status-badge success">+15.2%</span></td>
+                    </tr>
+                    <tr>
+                      <td>Email Lifecycle</td>
+                      <td>13,410</td>
+                      <td>11.8%</td>
+                      <td><span class="status-badge warning">+2.1%</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-card">
+          <span>Analytics workspace for marketing, revenue, and product teams.</span>
+          <span>&copy; <span data-current-year></span> Zenvora Admin. All rights reserved.</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
